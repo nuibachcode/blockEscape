@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Block Escape: The Flood</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="game-container">
+      <canvas id="gameCanvas" width="500" height="700"></canvas>
+
+      <div id="ui-layer">
+        <div class="hud-score">Độ cao: <span id="scoreVal">0</span>m</div>
+      </div>
+
+      <div id="menu-screen">
+        <h1>BLOCK ESCAPE</h1>
+        <p>Nước đang dâng lên! Leo hoặc Chết.</p>
+        <button onclick="startGame()">Bắt đầu</button>
+      </div>
+    </div>
+
+    <script src="js/constants.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/block.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
